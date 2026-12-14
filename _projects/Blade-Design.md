@@ -20,14 +20,14 @@ We chose the SG6043 airfoil because it produces high lift at the low Reynolds nu
 ![Isometric view of the blade in Fusion 360]({{ "/assets/images/BladeDesign/blade-cad-isometric.png" | relative_url }}){: width="300" }
 *Isometric view of the final blade in Fusion 360, showing the tapered chord, twist, and hub attachment.*
 
-![Predicted rotor torque versus wind speed at 2,000 RPM]({{ "/assets/images/BladeDesign/torque-model.png" | relative_url }})
+![Predicted rotor torque versus wind speed at 2,000 RPM]({{ "/assets/images/BladeDesign/torque-model.png" | relative_url }}){: style="width:100%;max-width:640px" }
 *Predicted rotor torque versus wind speed at 2,000 RPM, with the brake's torque limits shown.*
 
 ## Testing Summary
 
 We mounted the printed blades on a turbine shaft in a wind tunnel and loaded it with the magnetic particle brake, adjusting the brake to run the rotor at different speeds. LabVIEW recorded wind speed (from a Pitot tube), rotor speed, torque, and power for 46 steady-state points between 1,983 and 3,019 RPM at 4.7–4.9 m/s. From these we built a power curve and calculated the power coefficient and tip-speed ratio. The highest measured power was 1.50 W at 1,998 RPM, about 4.2 times the 0.361 W maximum from the baseline turbine we tested earlier in the course, and the blades stayed intact at every speed tested. Measured power was lower than the model's prediction, largely because the tunnel ran below the 6 m/s design speed. Next steps would be testing at 6 m/s, adding points below 2,000 RPM to find the true peak, and using CFD to iterate on camber and pitch before printing.
 
-![Measured power versus rotor speed compared with the Lab 4 baseline]({{ "/assets/images/BladeDesign/power-vs-lab4.png" | relative_url }})
+![Measured power versus rotor speed compared with the Lab 4 baseline]({{ "/assets/images/BladeDesign/power-vs-lab4.png" | relative_url }}){: style="width:100%;max-width:640px" }
 *Measured power versus rotor speed for our blades, compared with the maximum power of the Lab 4 baseline turbine.*
 
 ## My Contribution
